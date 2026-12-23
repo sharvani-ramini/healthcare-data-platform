@@ -1,0 +1,3 @@
+Paid Ratio = DIVIDE(SUM(Claims[Paid]),SUM(Claims[Billed]))
+Claims PMPM = DIVIDE(COUNTROWS(Claims),SUM(Members[MemberMonths]))
+Denial Rate = DIVIDE(CALCULATE(COUNTROWS(Claims),Claims[Status]="DENIED"),COUNTROWS(Claims))
